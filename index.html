@@ -1,84 +1,101 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta property="og:title" content="Portfolio Personal">
-    <meta property="og:description" content="Portfolio Personal de proyectos, donde se pueden visualizar mis diferentes proyectos  y soluciones de software.">
-    <meta property="og:image" content="images/Perfil2.jpg">
-
-    <title>TOMBER991</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blog personal, proyectos y cosas que voy aprendiendo.">
+  <meta name="theme-color" content="#101914">
+  <title>Mi rincón personal</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/sitio.js" defer></script>
 </head>
 <body>
+<div class="contenedor">
+  <div class="barra-superior"><span>SITIO PERSONAL</span><span class="estado">● EN CONSTRUCCIÓN</span><span>Desde Argentina</span></div>
+  <header class="cabecera">
+    <p class="marca">Un espacio personal en internet</p>
+    <h1>Mi rincón personal</h1>
+    <p>Programación, videojuegos, ideas y cosas que voy aprendiendo por el camino.</p>
+  </header>
+  <nav class="navegacion" aria-label="Navegación principal">
+  <a href="index.html">Inicio</a>
+  <a href="publicaciones/index.html">Publicaciones</a>
+  <a href="proyectos/index.html">Proyectos</a>
+  <a href="index.html#sobre-mi">Sobre mí</a>
+  <a href="index.html#contacto">Contacto</a>
+</nav>
 
-    <!-- HEADER -->
-    <header class="header">
-
-        <!-- img src="images/BANNER.png", alt="BANNER" class="banner" -->
-
-        <h1>PORTAFOLIO PERSONAL</h1>
-        <p>Página dedicada a mis diferentes proyectos de código.</p>
-    </header>
-
-    <!-- NAV -->
-    <nav class="menu" aria-label="Main menu">
-        <ul>
-            <li><a href="#">Inicio</a></li>
-            <li><a href="#">Sobre Mí</a></li>
-            <li><a href="#">Proyectos</a></li>
-            <li><a href="#">Contacto</a></li>
-        </ul>
-    </nav>
-
-    <!-- SECTION -->
-    <section class="personal">
-        <h2>Sobre Mí</h2>
-        <img src="images/fotoperfil.jpg" alt="Profile Picture" class="profile-pic">
-        <h4>Tomas Schmidt</h4>
-        <p>Programador python dedicado a diseñar soluciones de software. Busco combinar la tecnologia con mi creatividad y hacer del proceso algo entretenido.</p>
-    </section>
-
-    <section class="container">
-
-        <!-- PROJECTS -->
-
-        <h2>Mis Proyectos</h2>
-        <div class="project" onclick="toggleDescription(this)">
-            <h3>ArgBot: BOT de Discord bieen Argentino</h3>
-            <p class="description">El primer Bot de discord bien argentino, para darle un toque cultural a tus servidors con amigos.</p>
-            <a href="https://github.com/Tomber991/ArgBot" target="_blank">VER</a>
-            
+<div class="distribucion">
+  <aside class="columna">
+    <section class="panel" id="sobre-mi">
+      <h2 class="titulo-panel">Sobre mí</h2>
+      <div class="cuerpo">
+        <!-- Colocá tu foto en images/fotoperfil.jpg para que aparezca acá. -->
+        <img class="foto-perfil" src="images/fotoperfil.jpg" alt="Foto de perfil">
+        <h2 class="nombre-perfil">Tommi</h2>
+        <p class="subtitulo-perfil">Programación y creación digital</p>
+        <p class="texto-centro">Soy una persona interesada en la programación, los videojuegos y la tecnología. Este sitio reúne proyectos, ideas y aprendizajes.</p>
+        <h3 class="subtitulo">Intereses</h3>
+        <div class="etiquetas"><span class="etiqueta">Python</span><span class="etiqueta">Videojuegos</span><span class="etiqueta">Godot</span><span class="etiqueta">Pixel art</span><span class="etiqueta">Software</span><span class="etiqueta">Música</span></div>
+        <h3 class="subtitulo">Enlaces</h3>
+        <div class="enlaces-laterales">
+          <a href="https://github.com/Tomber991" target="_blank" rel="noopener noreferrer">Mi perfil de GitHub</a>
+          <a href="mailto:user991schm@gmail.com">Correo electrónico</a>
         </div>
-        <div class="project" onclick="toggleDescription(this)">
-            <h3>Dach: Mascota Virtual</h3>
-            <p class="description">Un proyecto de código en el que podes criar tus propios perros salchichas, aún en desarrollo y de código abierto!</p>
-            <a href="https://github.com/Tomber991/Dach" target="_blank">VER</a>
-        </div>
-        <div class="project" onclick="toggleDescription(this)">
-            <h3>1KB Dungeon</h3>
-            <p class="description">Un pequeño juego hecho con Tic80 Engine</p>
-            <a href="https://tomber991.itch.io/1kbdungeon" target="_blank">VER</a>
-        </div>
-        <iframe frameborder="0" src="https://itch.io/embed/1591481?border_width=5&amp;bg_color=1c1c1c&amp;fg_color=cdcdcd" width="560" height="175"><a href="https://tomber991.itch.io/1kbdungeon">1KB Dungeon by 991</a></iframe>
+      </div>
     </section>
-
-    <section class="contact">
-        <h2>CONTACTO</h2>
-        <form action="mailto:user991schm@gmail.com" method="post" enctype="text/plain">
-            <label for="name">Nombre:</label> 
-            <input type="text" id="name" name="name" required> <br>
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required> <br>
-            <label for="message">Mensaje:</label> <br>
-            <textarea id="message" name="message" rows="4" required></textarea><br>
-            <button type="submit">Enviar</button>
-        </form>
-        <p>Gmail: <a href="mailto:user991schm@gmail.com">user991sch@gmail.com</a></p>
-        <p>GitHub: <a href="https://github.com/Tomber991" target="_blank">Tomber991</a></p>
+    <section class="panel">
+      <h2 class="titulo-panel">Ahora mismo</h2>
+      <div class="cuerpo">
+        <div class="caja-info"><h3>En qué ando</h3><p>Aprendiendo, probando ideas y trabajando en proyectos propios.</p></div>
+      </div>
     </section>
-
-    <script src="scripts.js"></script>
+  </aside>
+  <main class="columna">
+    <section class="panel">
+      <h2 class="titulo-panel">Bienvenido</h2>
+      <div class="cuerpo introduccion">
+        <h2>Un sitio para compartir lo que hago</h2>
+        <p>Este espacio funciona como blog y archivo personal. Acá voy a publicar experiencias, cosas que descubro, avances de proyectos y temas que me interese guardar.</p>
+        <p>No busco que todo sea perfecto ni publicar por obligación. La idea es que el sitio crezca a medida que hago cosas.</p>
+      </div>
+    </section>
+    <section class="panel">
+      <div class="cuerpo">
+        <div class="cabecera-seccion"><h2 class="titulo-seccion">Publicaciones recientes</h2><small><a href="publicaciones/index.html">Ver todas →</a></small></div>
+        <div class="lista-publicaciones">
+          <article class="publicacion">
+            <time datetime="2026-12-12">12 de diciembre de 2026</time>
+            <h3>Inaugurando este espacio</h3>
+            <p>Una pequeña presentación del sitio y de la idea de reunir acá proyectos, aprendizajes y pensamientos.</p>
+            <a href="publicaciones/inaugurando-este-espacio.html">Leer publicación →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="panel">
+      <div class="cuerpo">
+        <div class="cabecera-seccion"><h2 class="titulo-seccion">Algunos proyectos</h2><small><a href="proyectos/index.html">Ver todos →</a></small></div>
+        <div class="tarjetas">
+          <article class="tarjeta"><span class="dato-tarjeta">BOT · PYTHON</span><h3>ArgBot</h3><p>Un bot de Discord con identidad argentina.</p><a class="boton-enlace" href="proyectos/argbot/index.html">Ver proyecto</a></article>
+          <article class="tarjeta"><span class="dato-tarjeta">JUEGO · EN DESARROLLO</span><h3>Dach</h3><p>Una mascota virtual en la que podés criar perros salchicha.</p><a class="boton-enlace" href="proyectos/dach/index.html">Ver proyecto</a></article>
+          <article class="tarjeta"><span class="dato-tarjeta">JUEGO · TIC-80</span><h3>1KB Dungeon</h3><p>Un pequeño juego creado con TIC-80.</p><a class="boton-enlace" href="proyectos/1kb-dungeon/index.html">Ver proyecto</a></article>
+        </div>
+      </div>
+    </section>
+    <section class="panel" id="contacto">
+      <h2 class="titulo-panel">Contacto</h2>
+      <div class="cuerpo">
+        <p>Podés encontrar mis proyectos en GitHub o escribirme por correo.</p>
+        <div class="enlaces-laterales">
+          <a href="https://github.com/Tomber991" target="_blank" rel="noopener noreferrer">GitHub: Tomber991</a>
+          <a href="mailto:user991schm@gmail.com">user991schm@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+<footer class="pie">Hecho con HTML, CSS y curiosidad · <span data-anio>2026</span></footer>
+</div>
 </body>
 </html>

@@ -1,0 +1,40 @@
+# Sitio personal
+
+## Cómo probarlo
+1. Descomprimí la carpeta.
+2. Abrí `index.html` en el navegador.
+3. Para publicarlo, subí el contenido de esta carpeta al repositorio de GitHub Pages.
+
+## Estructura
+- `index.html`: página principal.
+- `publicaciones/index.html`: listado del blog.
+- `publicaciones/`: una página HTML por publicación.
+- `proyectos/index.html`: catálogo de proyectos.
+- `proyectos/<proyecto>/index.html`: página individual de cada proyecto.
+- `css/estilos.css`: diseño y colores.
+- `js/sitio.js`: pequeñas funciones comunes.
+- `images/`: imágenes del sitio.
+
+## Tu foto
+Copiá tu foto a `images/fotoperfil.jpg`. Si el nombre es distinto, cambiá la ruta del atributo `src` en `index.html`.
+
+## Cómo crear una publicación
+1. Copiá `publicaciones/inaugurando-este-espacio.html`.
+2. Cambiale el nombre, por ejemplo `mi-nueva-publicacion.html`.
+3. Cambiá título, fecha y contenido.
+4. Agregá una tarjeta que enlace a esa página en `publicaciones/index.html`.
+5. Si querés que aparezca en la portada, actualizá también la sección de publicaciones recientes de `index.html`.
+
+En las páginas dentro de `publicaciones/` se usan rutas `../css/estilos.css` y `../js/sitio.js`, porque están un nivel más abajo.
+
+## Cómo crear un proyecto nuevo
+1. Creá una carpeta dentro de `proyectos/`, por ejemplo `mi-juego/`.
+2. Copiá una página individual existente y guardala como `proyectos/mi-juego/index.html`.
+3. Ajustá el contenido y los enlaces.
+4. Agregá una tarjeta en `proyectos/index.html` y, si querés, otra en la portada.
+
+## Cómo incrustar un juego web
+Si el juego está publicado en una dirección web y permite mostrarse dentro de otra página, podés usar un `iframe`. El ejemplo de `1KB Dungeon` ya muestra esa idea. Para un juego hecho por vos, también podés poner sus archivos dentro de `proyectos/mi-juego/juego/` y enlazar su `index.html`.
+
+## Publicar en GitHub Pages
+Subí los archivos y carpetas manteniendo esta estructura. GitHub Pages debe apuntar a la rama y carpeta donde está el `index.html` principal. No subas solamente el archivo ZIP: descomprimí primero el contenido.
